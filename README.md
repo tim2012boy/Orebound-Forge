@@ -1,38 +1,25 @@
 # Orebound: The Art of Forging
 
-A Minecraft Forge 1.20.1 mod built around free-form alloy crafting and custom equipment.
+Minecraft Forge 1.20.1 mod focused on free-form alloy crafting and custom materials.
 
-## Implemented in 0.1.0
+## Version 0.2.0
 
-- Orebound Forge block with a custom GUI.
-- Four material input slots, a fuel slot, and an alloy output slot.
-- Alloy composition is calculated from input stack quantities and stored on the resulting ingot. Each alloy ingot uses a 10-unit material batch.
-- 24 custom material ingots: 10 Overworld materials, 7 Nether materials, and 7 End materials.
-- Vanilla metals and selected gems can also be used as forging materials.
-- Temperature-based processing with vanilla fuel and three Orebound fuels.
-- Server-authoritative processing and vanilla container synchronization for multiplayer.
-- Block inventory, fuel, temperature, and processing progress are saved with the world.
-- GitHub Actions builds the mod jar and uploads it as an artifact.
+- Orebound has its own **Orebound** creative tab containing the forge, all 24 ore blocks, all 24 material ingots, alloy ingots, and special fuels.
+- Ore blocks also appear in the vanilla **Natural Blocks** tab.
+- Material ingots, alloy ingots, and special fuels also appear in **Ingredients**.
+- 24 registered ore blocks with blockstates, models, loot tables, and furnace/blast-furnace recipes.
+- Forge GUI, four material slots, fuel, heat, alloy composition and multiplayer-safe server processing.
+- Temperature-based processing with vanilla and Orebound fuels.
+- Material shimmer and forge flame/smoke effects.
 
-## Planned milestones
+## Current limitation
 
-- Ore blocks and dimension-specific world generation.
-- Upgrade path for the forge: Basic, Reinforced, Infernal, and Void.
-- Free-form tool and armor creation from alloy ingots.
-- Custom 3D equipment models and material-dominant appearances.
-- Per-item visual effects and animations.
-- Additional structures and progression balancing.
+The ore blocks are registered and available in Creative, but natural world generation is not included yet. The custom equipment, forge upgrades, and dedicated material textures/models are planned for later milestones.
 
 ## Build
 
-Requirements: Java 17 and Gradle 8.8.
+Java 17 and Gradle 8.8:
 
     gradle --no-daemon build
 
-The build artifact is uploaded by the **Build Orebound** GitHub Actions workflow.
-
-## Target versions
-
-- Minecraft 1.20.1
-- Minecraft Forge 47.2.0
-- Java 17
+The GitHub Actions workflow builds the mod jar and uploads it as an artifact.

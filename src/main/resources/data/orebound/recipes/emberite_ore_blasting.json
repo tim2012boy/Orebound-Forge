@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "orebound:emberite_ore"
+  },
+  "result": {
+    "item": "orebound:emberite_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "orebound:block/magma_crystal_ore"
+    }
+  }
+}

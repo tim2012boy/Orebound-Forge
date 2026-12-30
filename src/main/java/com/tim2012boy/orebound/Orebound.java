@@ -17,12 +17,16 @@ public final class Orebound {
         ModItems.ITEMS.register(bus);
         ModBlockEntities.BLOCK_ENTITY_TYPES.register(bus);
         ModMenus.MENUS.register(bus);
+        ModCreativeTabs.TABS.register(bus);
         bus.addListener(Orebound::addCreativeItems);
     }
 
     private static void addCreativeItems(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
             event.accept(ModItems.OREBOUND_FORGE.get());
+        }
+        if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
+            ModItems.ORE_BLOCK_ITEMS.values().forEach(item -> event.accept(item.get()));
         }
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.accept(ModItems.ALLOY_INGOT.get());

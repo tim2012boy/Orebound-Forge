@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "orebound:tin_ore",
+    "orebound:nickel_ore",
+    "orebound:silver_ore",
+    "orebound:cobalt_ore",
+    "orebound:titanium_ore",
+    "orebound:chromium_ore",
+    "orebound:tungsten_ore",
+    "orebound:platinum_ore",
+    "orebound:bismuth_ore",
+    "orebound:vanadium_ore",
+    "orebound:emberite_ore",
+    "orebound:cinderium_ore",
+    "orebound:basaltium_ore",
+    "orebound:brimstone_ore",
+    "orebound:hellsteel_ore",
+    "orebound:magma_crystal_ore",
+    "orebound:ashen_silver_ore",
+    "orebound:mithril_ore",
+    "orebound:adamantite_ore",
+    "orebound:orichalcum_ore",
+    "orebound:starsteel_ore",
+    "orebound:aetherium_ore",
+    "orebound:voidstone_ore",
+    "orebound:dragonite_ore"
+  ]
+}

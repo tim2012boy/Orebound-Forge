@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "orebound:basaltium_ore"
+  },
+  "result": {
+    "item": "orebound:basaltium_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

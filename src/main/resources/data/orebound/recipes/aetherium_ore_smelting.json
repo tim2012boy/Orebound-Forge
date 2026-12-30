@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "orebound:aetherium_ore"
+  },
+  "result": {
+    "item": "orebound:aetherium_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

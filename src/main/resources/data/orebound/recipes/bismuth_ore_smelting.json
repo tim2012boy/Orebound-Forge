@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "orebound:bismuth_ore"
+  },
+  "result": {
+    "item": "orebound:bismuth_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "orebound:dragonite_ore"
+  },
+  "result": {
+    "item": "orebound:dragonite_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

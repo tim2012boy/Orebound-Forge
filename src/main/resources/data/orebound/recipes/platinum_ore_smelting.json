@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "orebound:platinum_ore"
+  },
+  "result": {
+    "item": "orebound:platinum_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

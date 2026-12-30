@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "orebound:orichalcum_ore"
+  },
+  "result": {
+    "item": "orebound:orichalcum_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

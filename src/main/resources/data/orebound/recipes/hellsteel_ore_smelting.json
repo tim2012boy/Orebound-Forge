@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "orebound:hellsteel_ore"
+  },
+  "result": {
+    "item": "orebound:hellsteel_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

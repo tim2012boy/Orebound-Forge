@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "orebound:magma_crystal_ore"
+  },
+  "result": {
+    "item": "orebound:magma_crystal_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "orebound:block/cobalt_ore"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "orebound:chromium_ore"
+  },
+  "result": {
+    "item": "orebound:chromium_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}
