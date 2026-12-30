@@ -1,5 +1,6 @@
 {
   "variants": {
-    "": { "model": "orebound:block/orebound_forge" }
+    "lit=false": { "model": "orebound:block/orebound_forge_off" },
+    "lit=true": { "model": "orebound:block/orebound_forge_on" }
   }
 }

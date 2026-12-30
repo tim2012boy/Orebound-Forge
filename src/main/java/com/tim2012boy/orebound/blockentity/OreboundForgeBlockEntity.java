@@ -91,6 +91,17 @@ public class OreboundForgeBlockEntity extends BlockEntity implements Container, 
             forge.temperature--;
             if (level.getGameTime() % 10 == 0) forge.setChanged();
         }
+        forge.updateLitState(level, pos);
+    }
+
+    private void updateLitState(Level level, BlockPos pos) {
+        BlockState current = level.getBlockState(pos);
+        boolean shouldBeLit = temperature > 0;
+        if (current.hasProperty(net.minecraft.world.level.block.state.properties.BlockStateProperties.LIT)
+                && current.getValue(net.minecraft.world.level.block.state.properties.BlockStateProperties.LIT) != shouldBeLit) {
+            level.setBlock(pos, current.setValue(
+                    net.minecraft.world.level.block.state.properties.BlockStateProperties.LIT, shouldBeLit), 3);
+        }
     }
 
     private boolean consumeFuel() {

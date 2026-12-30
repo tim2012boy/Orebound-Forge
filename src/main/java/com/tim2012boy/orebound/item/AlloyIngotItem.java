@@ -10,6 +10,11 @@ import org.jetbrains.annotations.Nullable;
 
 public class AlloyIngotItem extends Item {
     public AlloyIngotItem(Properties properties) { super(properties); }
+
+    @Override
+    public boolean isFoil(ItemStack stack) {
+        return true;
+    }
     @Override public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltip, TooltipFlag flag) {
         super.appendHoverText(stack, level, tooltip, flag);
         CompoundTag tag = stack.getTag();
