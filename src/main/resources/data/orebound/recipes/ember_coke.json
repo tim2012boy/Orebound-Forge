@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:coal" },
+    { "item": "orebound:brimstone_ingot" }
+  ],
+  "result": { "item": "orebound:ember_coke", "count": 3 }
+}
