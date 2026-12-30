@@ -1,23 +1,38 @@
 # Orebound: The Art of Forging
 
-A Minecraft Forge 1.20.1 mod focused on free-form alloy crafting, custom materials, and upgradeable forging.
+A Minecraft Forge 1.20.1 mod built around free-form alloy crafting and custom equipment.
 
-## Current milestone
+## Implemented in 0.1.0
 
-The first implementation milestone provides the Forge project scaffold, an Orebound Forge block and multiplayer-safe menu, server-authoritative alloy processing, temperature/fuel handling, and 24 registered material ingots. World generation, the full custom equipment catalogue, armor models, and advanced visual effects are planned follow-up milestones.
+- Orebound Forge block with a custom GUI.
+- Four material input slots, a fuel slot, and an alloy output slot.
+- Alloy composition is calculated from input stack quantities and stored on the resulting ingot.
+- 24 custom material ingots: 10 Overworld materials, 7 Nether materials, and 7 End materials.
+- Vanilla metals and selected gems can also be used as forging materials.
+- Temperature-based processing with vanilla fuel and three Orebound fuels.
+- Server-authoritative processing and vanilla container synchronization for multiplayer.
+- Block inventory, fuel, temperature, and processing progress are saved with the world.
+- GitHub Actions builds the mod jar and uploads it as an artifact.
+
+## Planned milestones
+
+- Ore blocks and dimension-specific world generation.
+- Upgrade path for the forge: Basic, Reinforced, Infernal, and Void.
+- Free-form tool and armor creation from alloy ingots.
+- Custom 3D equipment models and material-dominant appearances.
+- Per-item visual effects and animations.
+- Additional structures and progression balancing.
 
 ## Build
 
-Use Java 17 and Gradle 8.8:
+Requirements: Java 17 and Gradle 8.8.
 
-```bash
-gradle build
-```
+    gradle --no-daemon build
 
-The GitHub Actions workflow builds the mod and uploads the jar as an artifact.
+The build artifact is uploaded by the **Build Orebound** GitHub Actions workflow.
 
-## Target
+## Target versions
 
 - Minecraft 1.20.1
-- Minecraft Forge 47.2.x
+- Minecraft Forge 47.2.0
 - Java 17

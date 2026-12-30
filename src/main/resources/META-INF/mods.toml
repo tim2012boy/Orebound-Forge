@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="orebound"
+version="0.1.0"
+displayName="Orebound: The Art of Forging"
+authors="tim2012boy"
+description='''
+Orebound adds a free-form alloy forging system, custom materials, and an upgradeable forge.
+'''
+
+[[dependencies.orebound]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.orebound]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

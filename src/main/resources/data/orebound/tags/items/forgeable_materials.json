@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:iron_ingot","minecraft:copper_ingot","minecraft:gold_ingot","minecraft:netherite_ingot",
+    "minecraft:diamond","minecraft:emerald","minecraft:amethyst_shard","minecraft:lapis_lazuli","minecraft:redstone",
+    "orebound:tin_ingot","orebound:nickel_ingot","orebound:silver_ingot","orebound:cobalt_ingot","orebound:titanium_ingot",
+    "orebound:chromium_ingot","orebound:tungsten_ingot","orebound:platinum_ingot","orebound:bismuth_ingot","orebound:vanadium_ingot",
+    "orebound:emberite_ingot","orebound:cinderium_ingot","orebound:basaltium_ingot","orebound:brimstone_ingot","orebound:hellsteel_ingot",
+    "orebound:magma_crystal_ingot","orebound:ashen_silver_ingot","orebound:mithril_ingot","orebound:adamantite_ingot",
+    "orebound:orichalcum_ingot","orebound:starsteel_ingot","orebound:aetherium_ingot","orebound:voidstone_ingot","orebound:dragonite_ingot"
+  ]
+}
