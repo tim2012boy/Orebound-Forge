@@ -2,23 +2,23 @@
 
 Minecraft Forge 1.20.1 mod focused on free-form alloy crafting and custom materials.
 
-## Version 0.3.0
+## Version 0.3.1
 
-- Own **Orebound** creative tab with the forge, all 24 ore blocks, all 24 ingots, alloy ingot, and special fuels.
-- Ore blocks also appear in vanilla **Natural Blocks**; ingots and fuels appear in **Ingredients**.
-- 24 custom ore blocks with models, loot tables, furnace and blast-furnace recipes.
-- Natural ore generation is configured for new chunks:
-  - 10 Overworld ores in stone and deepslate, with different height and vein frequencies.
-  - 7 Nether ores in Nether replaceable blocks.
-  - 7 End ores in End Stone.
-- Forge GUI, alloy processing, fuel, temperature, server-authoritative container processing, and item persistence.
-- Animated material shimmer and forge flame/smoke effects.
+- Orebound Forge GUI now reports why smelting cannot start, including missing materials, invalid items, missing fuel, and a blocked output slot.
+- The forge can preheat automatically when fuel is inserted; its temperature, fuel, and alloy progress are synchronized and saved.
+- Alloy batches use 10 material units per ingot.
+- Unique 32x32 pixel-art PNG textures for all 24 custom ore blocks and all 24 ingots.
+- Unique textures for alloy ingot, special fuels, and the Orebound Forge block.
+- Russian and English display names for all ore blocks and ingots.
+- Creative tab includes the forge, ore blocks, ingots, alloy, and special fuels.
+- Natural ore generation for newly generated chunks: 10 Overworld ores, 7 Nether ores, and 7 End ores.
+- Server-authoritative forge processing and container synchronization for multiplayer.
 
-## Current limitations
+## Notes
 
-- Ore generation applies to newly generated chunks; existing explored chunks are not retroactively changed.
-- Ore balance and actual in-game spawn distribution still need playtesting.
-- Custom tool/armor crafting, forge upgrades, individual 3D equipment models, and per-equipment animations remain planned.
+- Ore generation only affects newly generated chunks.
+- The forge needs 10, 20, 30, ... material items to produce 1, 2, 3, ... alloy ingots.
+- The next milestone is free-form tool and armor crafting from the produced alloys.
 
 ## Build
 

@@ -36,7 +36,7 @@ public class OreboundForgeScreen extends AbstractContainerScreen<OreboundForgeMe
         g.drawString(font,Component.translatable("screen.orebound.forge.materials"),10,29,0xFFE2C7A5,false);
         g.drawString(font,Component.translatable("screen.orebound.forge.recipe_hint"),10,68,0xFFC9B7A2,false);
         g.drawString(font,Component.translatable("screen.orebound.forge.status."+menu.getStatus()),10,78,0xFFFFC078,false);
-        g.drawString(font,Component.translatable("screen.orebound.forge.fuel"),10,82,0xFFE2C7A5,false);
+        g.drawString(font,Component.translatable("screen.orebound.forge.fuel"),10,89,0xFFE2C7A5,false);
         g.drawString(font,Component.translatable("screen.orebound.forge.temperature",menu.getTemperature()),10,106,0xFFFFB36A,false);
         g.drawString(font,Component.translatable("container.inventory"),8,inventoryLabelY,0xFFE2C7A5,false);
     }
