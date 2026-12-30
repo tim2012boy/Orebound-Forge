@@ -18,7 +18,7 @@ import org.jetbrains.annotations.Nullable;
 
 public class OreboundForgeBlockEntity extends BlockEntity implements Container, MenuProvider {
     public static final int INPUT_SLOTS = 4, FUEL_SLOT = 4, OUTPUT_SLOT = 5, SLOT_COUNT = 6;
-    public static final int REQUIRED_TEMPERATURE = 480, MAX_TEMPERATURE = 800, MAX_PROGRESS = 100;
+    public static final int REQUIRED_TEMPERATURE = 480, MAX_TEMPERATURE = 800, MAX_PROGRESS = 100, UNITS_PER_ALLOY_INGOT = 10;
     private final NonNullList<ItemStack> items = NonNullList.withSize(SLOT_COUNT, ItemStack.EMPTY);
     private int progress, temperature, burnTime, maxBurnTime;
     private boolean processing;
@@ -65,7 +65,7 @@ public class OreboundForgeBlockEntity extends BlockEntity implements Container, 
             if (!stack.is(ModTags.Items.FORGEABLE_MATERIALS)) return false;
             total += stack.getCount();
         }
-        if (total < 4 || total % 4 != 0) return false;
+        if (total < UNITS_PER_ALLOY_INGOT || total % UNITS_PER_ALLOY_INGOT != 0) return false;
         if (temperature < REQUIRED_TEMPERATURE && burnTime <= 0 && getFuelBurnTime(items.get(FUEL_SLOT)) <= 0) return false;
         progress = 0;
         processing = true;
@@ -89,7 +89,7 @@ public class OreboundForgeBlockEntity extends BlockEntity implements Container, 
             if (level.getGameTime() % 5 == 0) forge.setChanged();
         } else if (forge.temperature > 0 && level.getGameTime() % 2 == 0) {
             forge.temperature--;
-            if (level.getGameTime() % 10 == 0) forge.syncToClients();
+            if (level.getGameTime() % 10 == 0) forge.setChanged();
         }
     }
 
@@ -124,7 +124,7 @@ public class OreboundForgeBlockEntity extends BlockEntity implements Container, 
             CompoundTag entry = composition.getCompound(i);
             entry.putInt("percent", Math.round(entry.getInt("count") * 100.0F / Math.max(1, total)));
         }
-        ItemStack alloy = new ItemStack(ModItems.ALLOY_INGOT.get(), total / 4);
+        ItemStack alloy = new ItemStack(ModItems.ALLOY_INGOT.get(), total / UNITS_PER_ALLOY_INGOT);
         CompoundTag tag = alloy.getOrCreateTag();
         tag.put("Materials", composition);
         tag.putString("Dominant", dominantId);
