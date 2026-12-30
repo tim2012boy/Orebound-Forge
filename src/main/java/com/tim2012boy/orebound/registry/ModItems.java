@@ -10,7 +10,7 @@ public final class ModItems {
  public static final RegistryObject<Item> MAGMA_CORE=ITEMS.register("magma_core",()->new AnimatedMaterialItem(new Item.Properties()));
  public static final RegistryObject<Item> VOID_CHARGE=ITEMS.register("void_charge",()->new AnimatedMaterialItem(new Item.Properties()));
  public static final Map<String,RegistryObject<Item>> MATERIAL_INGOTS=new LinkedHashMap<>(),ORE_BLOCK_ITEMS=new LinkedHashMap<>(),FORGED_TOOLS=new LinkedHashMap<>();
- static { String[] ids=["tin","nickel","silver","cobalt","titanium","chromium","tungsten","platinum","bismuth","vanadium","emberite","cinderium","basaltium","brimstone","hellsteel","magma_crystal","ashen_silver","mithril","adamantite","orichalcum","starsteel","aetherium","voidstone","dragonite"]; int n=0;
+ static { String[] ids=new String[]{"tin","nickel","silver","cobalt","titanium","chromium","tungsten","platinum","bismuth","vanadium","emberite","cinderium","basaltium","brimstone","hellsteel","magma_crystal","ashen_silver","mithril","adamantite","orichalcum","starsteel","aetherium","voidstone","dragonite"}; int n=0;
  for(String id:ids) MATERIAL_INGOTS.put(id,ITEMS.register(id+"_ingot",()->new AnimatedMaterialItem(new Item.Properties())));
  ModBlocks.ORE_BLOCKS.forEach((id,b)->ORE_BLOCK_ITEMS.put(id,ITEMS.register(id+"_ore",()->new BlockItem(b.get(),new Item.Properties()))));
  for(String id:ids){ final int k=n++; OreboundTier t=new OreboundTier(180+k*45,4+k*.22f,1+k*.18f,1+k/5,8+k,()->Ingredient.of(MATERIAL_INGOTS.get(id).get()));
