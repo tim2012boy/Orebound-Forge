@@ -6,7 +6,7 @@ A Minecraft Forge 1.20.1 mod built around free-form alloy crafting and custom eq
 
 - Orebound Forge block with a custom GUI.
 - Four material input slots, a fuel slot, and an alloy output slot.
-- Alloy composition is calculated from input stack quantities and stored on the resulting ingot.
+- Alloy composition is calculated from input stack quantities and stored on the resulting ingot. Each alloy ingot uses a 10-unit material batch.
 - 24 custom material ingots: 10 Overworld materials, 7 Nether materials, and 7 End materials.
 - Vanilla metals and selected gems can also be used as forging materials.
 - Temperature-based processing with vanilla fuel and three Orebound fuels.
